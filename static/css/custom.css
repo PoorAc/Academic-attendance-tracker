@@ -1,0 +1,34 @@
+.sidebar {
+    min-height: calc(100vh - 56px);
+    background-color: #f8f9fa;
+}
+
+.attendance-present { 
+    background-color: #d4edda; 
+}
+
+.attendance-absent { 
+    background-color: #f8d7da; 
+}
+
+.attendance-late { 
+    background-color: #fff3cd; 
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+}
+
+.progress {
+    height: 20px;
+}
+
+.badge {
+    font-size: 0.75em;
+}
